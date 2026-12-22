@@ -11,9 +11,10 @@ The official [Markdown references](../README.md#official-references) guided the 
 | Verified file | SHA-256 |
 | --- | --- |
 | Installed SDK | `e38e24e53890ffa0bc4eefb4c956f1c4a7a112bb6354de58bbc17a5751bdea30` |
-| Tested study JAR | `2ec257698a386beda18c9901aef5c08f97546b43085d1c90c0dccb8225426eac` |
+| Current study JAR (headless tests) | `eb55ff6e34e7faa1ed9202f744f460bb817d8c0b28ae7560da72a78f3fe9a0e3` |
+| Earlier study JAR (desktop tests) | `2ec257698a386beda18c9901aef5c08f97546b43085d1c90c0dccb8225426eac` |
 
-The study JAR contains only the manifest and compiled classes under `thezone/`. A second build with the same toolchain matched the JAR used in the final desktop check byte for byte. A different JDK may produce a different checksum.
+The study JAR contains only the manifest and compiled classes under `thezone/`. Two builds with the same toolchain produced identical JARs. The SDK harness verified the `qseworks` menu name. Desktop and desktop replay checks below predate the menu change. A different JDK may produce a different checksum.
 
 ## What ran
 

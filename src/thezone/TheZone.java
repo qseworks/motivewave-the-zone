@@ -39,7 +39,7 @@ import thezone.ZoneEngine.Zone;
 
 @StudyHeader(
     namespace = "custom.thezone", id = "THE_ZONE", name = "The Zone",
-    label = "The Zone", menu = "Custom",
+    label = "The Zone", menu = "qseworks",
     desc = "Projects the high and low of a confirmed extreme bar. On the strip, click for an upper zone or Shift-click for a lower zone.",
     overlay = true, signals = false, strategy = false, supportsBarUpdates = false)
 public class TheZone extends Study {

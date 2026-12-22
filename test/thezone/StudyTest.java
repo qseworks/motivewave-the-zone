@@ -148,7 +148,7 @@ final class StudyTest {
     direct.initialize(defaults);
     direct.onLoad(defaults);
     var h = type.getAnnotation(StudyHeader.class);
-    check(h != null && h.name().equals("The Zone") && h.overlay() && h.menu().equals("Custom"), "registration");
+    check(h != null && h.name().equals("The Zone") && h.overlay() && h.menu().equals("qseworks"), "registration");
     check(!h.strategy() && !h.signals() && direct.getRuntimeDescriptor().getSignals().isEmpty(), "overlay only");
     var sd = direct.getSettingsDescriptor();
     check(sd.getSetting(TheZone.PINS) != null && !sd.getSetting(TheZone.PINS).isAllowUserDefaults(), "private pins");

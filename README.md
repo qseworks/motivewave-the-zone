@@ -10,11 +10,11 @@ Project the full range of a swing high or low across a price chart. Let the stud
 
 ## Install
 
-Tested with **MotiveWave 7.1.7 on macOS** and Java 25 bytecode.
+The current build targets **MotiveWave 7.1.7 on macOS** and Java 25 bytecode. The linked v1.0.0 release predates the menu change.
 
-1. [Download TheZone.jar](https://github.com/qseworks/motivewave-the-zone/releases/download/v1.0.0/TheZone.jar) from [release v1.0.0](https://github.com/qseworks/motivewave-the-zone/releases/tag/v1.0.0) or [build it from source](#build-and-test).
+1. Use the supplied `dist/TheZone.jar` for the **qseworks** menu. You can also [download the earlier TheZone.jar](https://github.com/qseworks/motivewave-the-zone/releases/download/v1.0.0/TheZone.jar) from [release v1.0.0](https://github.com/qseworks/motivewave-the-zone/releases/tag/v1.0.0) or [build it from source](#build-and-test).
 2. In a chart, open **Study → All Studies → Import → Add**. Select the JAR and click **Import**.
-3. Filter for **The Zone**, select the overlay and click **OK**. Review the **Zones** tab and click **Add**.
+3. Select **Study → qseworks → The Zone** or filter for **The Zone** in All Studies, select the overlay and click **OK**. Review the **Zones** tab and click **Add**.
 
 | Find the overlay | Choose the settings |
 | --- | --- |

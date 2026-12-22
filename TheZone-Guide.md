@@ -1,6 +1,6 @@
 # The Zone • Quick start
 
-[Download TheZone.jar for v1.0.0](https://github.com/qseworks/motivewave-the-zone/releases/download/v1.0.0/TheZone.jar). **Install** in MotiveWave using **Study → All Studies → Import → Add**. Select `TheZone.jar`, click **Import**, filter for **The Zone**, select it and click **OK → Add**. Tested on MotiveWave 7.1.7 for macOS.
+**Install** the supplied `TheZone.jar` in MotiveWave using **Study → All Studies → Import → Add**. Select the JAR and click **Import**. Choose **Study → qseworks → The Zone**, review the settings and click **Add**. The [earlier v1.0.0 release](https://github.com/qseworks/motivewave-the-zone/releases/download/v1.0.0/TheZone.jar) predates the menu change.
 
 **Read the chart.** Each zone projects the entire high–low range of one bar. Orange H marks an upper range. Teal L marks a lower range. Hover over a boundary for the prices and times. A revisit can overlap only part of the range. The overlay creates no alerts, entry signals or orders.
 
